@@ -1,0 +1,6 @@
+{
+  "name": "FitForge",
+  "description": "FitForge - Premium Fitness Website. Transform Your Body, Transform Your Life with personalized workout plans, nutrition guidance, and expert coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
